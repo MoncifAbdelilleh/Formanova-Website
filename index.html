@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Formanova – Learn a skill. Get the job.</title>
+<link rel="shortcut icon" type="image/x-icon" href="images/icon.png">
+<meta name="description" content="Formanova is a mobile app where students take expert-led courses, earn certificates and apply to jobs from recruiters.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <img src="images/icon.png" alt="" width="36" height="36">
+      <span>Formanova</span>
+    </a>
+    <nav><a href="#roles">Who it’s for</a><a href="#features">Features</a><a href="#reviews">Reviews</a><a href="#download">Download</a></nav>
+    <button class="theme" id="theme" aria-label="Switch light or dark theme">◐</button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Learn a skill. Get the job.</h1>
+      <p class="lead">Formanova is the app where students take expert-led courses, earn certificates and apply to jobs from recruiters, without leaving one place.</p>
+      <div class="row">
+        <p class="btn" href="#download">Download soon<p/>
+        <a class="btn ghost" href="#roles">See how it works</a>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="phone" role="img" aria-label="Formanova app screens: a course, a certificate and a job application">
+        <div class="screen on">
+          <small>Course</small>
+          <h4>Flutter for beginners</h4>
+          <div class="video">▶</div>
+          <div><small>Lesson 12 of 12</small><div class="bar" style="margin-top:6px"><span></span></div></div>
+          <div class="lessons"><div>Widgets and layouts</div><div>State management</div><div>Publish your app</div></div>
+        </div>
+        <div class="screen">
+          <small>Portfolio</small>
+          <h4>Your new certificate</h4>
+          <div class="cert">
+            <span class="seal">📜</span>
+            <b style="font-family:var(--display)">Flutter for beginners</b>
+            <span class="chip">Verified</span>
+            <small>Added to your portfolio</small>
+          </div>
+        </div>
+        <div class="screen">
+          <small>Jobs</small>
+          <h4>Jobs for you</h4>
+          <div class="job hit"><span class="ic">💼</span><div><b>Junior developer</b><small>Application sent</small></div><span class="chip">Applied</span></div>
+          <div class="job"><span class="ic">🧑‍💻</span><div><b>Mobile intern</b><small>Open</small></div><span class="chip idle">Apply</span></div>
+          <div class="job"><span class="ic">🎨</span><div><b>UI designer</b><small>Open</small></div><span class="chip idle">Apply</span></div>
+        </div>
+      </div>
+      <div class="dots" role="group" aria-label="Choose a screen">
+        <button aria-label="Course screen" aria-current="true"></button>
+        <button aria-label="Certificate screen" aria-current="false"></button>
+        <button aria-label="Jobs screen" aria-current="false"></button>
+      </div>
+    </div>
+  </div>
+
+  <section id="roles">
+    <div class="wrap">
+      <div class="head">
+        <h2>One app, three ways to use it</h2>
+        <p class="lead">Pick your role when you create an account. Each one gets its own home screen and tools.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Roles">
+        <button role="tab" id="t0" aria-selected="true" aria-controls="p0">Student</button>
+        <button role="tab" id="t1" aria-selected="false" aria-controls="p1" tabindex="-1">Teacher</button>
+        <button role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1">Recruiter</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
+        <div><h3>Learn new skills and find jobs</h3><p>Follow a course lesson by lesson, collect certificates, and show your work to the people who hire.</p></div>
+        <ul>
+          <li>Browse courses and watch lessons in the built-in player</li>
+          <li>Track your progress and learning history</li>
+          <li>Earn certificates and keep them in your portfolio</li>
+          <li>Apply to job offers and follow your applications</li>
+          <li>Rate the courses you finish</li>
+          <li>Edit your profile and share it with recruiters</li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+        <div><h3>Create courses and teach students</h3><p>Turn what you know into a course, publish it, and see who is learning from you.</p></div>
+        <ul>
+          <li>Build courses with lessons, videos and PDF files</li>
+          <li>Set the price of your certificate</li>
+          <li>Edit and manage all your courses in one list</li>
+          <li>Get a public teacher profile with student ratings</li>
+          <li>Update or fix a course after it is published</li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <div><h3>Post jobs and find talent</h3><p>Reach people who have proven their skills, and review them before you reply.</p></div>
+        <ul>
+          <li>Post a job with a title, description and salary</li>
+          <li>Edit or close offers at any time</li>
+          <li>See every applicant for each offer</li>
+          <li>Open a candidate’s public profile and portfolio</li>
+          <li>Follow your jobs and applicants from a dashboard</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="head"><h2>From first lesson to first interview</h2><p class="lead">Here is the path most students follow in Formanova.</p></div>
+      <ol class="how">
+        <li><h3>Create your account</h3><p>Sign up with email, verify your phone by SMS, and choose Student, Teacher or Recruiter.</p></li>
+        <li><h3>Take a course</h3><p>Pick a course from an expert teacher and follow its lessons, videos and PDF files.</p></li>
+        <li><h3>Earn your certificate</h3><p>Finish the course and add the certificate to your portfolio.</p></li>
+        <li><h3>Apply to jobs</h3><p>Send your profile to recruiters and follow every application in the app.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="head"><h2>Built for everyday use</h2></div>
+      <div class="feat">
+        <div><h3>Courses that stay with you</h3><p>Pick up a lesson where you left off. Videos and PDFs open inside the app.</p></div>
+        <div><h3>A portfolio you can share</h3><p>Certificates and projects live on a public profile that recruiters can open.</p></div>
+        <div><h3>English, French and Arabic</h3><p>Switch language at any time. Arabic is laid out right to left.</p></div>
+        <div><h3>Light and dark themes</h3><p>Read comfortably during the day or late at night.</p></div>
+        <div><h3>Notifications that matter</h3><p>Get a push message when something changes in your courses or applications.</p></div>
+        <div><h3>Secure sign in</h3><p>Create an account with email or verify your phone number by SMS. Forgot your password? Reset it in a few taps.</p></div>
+        <div><h3>Learning history</h3><p>See every course you started or finished, so you always know what to continue.</p></div>
+        <div><h3>Applied jobs in one list</h3><p>Check which jobs you applied to and where each application stands.</p></div>
+        <div><h3>Ratings for courses</h3><p>Students rate what they learned, and teachers see how their courses are doing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="head"><h2>Questions</h2></div>
+      <div class="faq">
+        <details><summary>Is Formanova free?</summary><p>Creating an account is free. Teachers can set a price for the certificate of their course.</p></details>
+        <details><summary>Who can use it?</summary><p>Students who want to learn and find work, teachers who want to publish courses, and recruiters who want to hire.</p></details>
+        <details><summary>Which languages does it support?</summary><p>English, French and Arabic, including right-to-left layout for Arabic.</p></details>
+        <details><summary>Can I install it now?</summary><p>Yes. Download the app directly from this website. It will also arrive on the App Store and Google Play soon.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="head"><h2>What people say</h2><p class="lead">Used Formanova? Tell us what you think. Your review helps other students and teachers.</p></div>
+      <div class="rev-top" id="summary" hidden>
+        <div class="rev-avg" id="avg">0.0</div>
+        <div><div class="stars" id="avgStars" aria-hidden="true"></div><small id="total"></small></div>
+      </div>
+      <div class="rev-grid">
+        <form class="rform" id="rform" novalidate>
+          <label class="f">Your name
+            <input type="text" id="rname" maxlength="40" autocomplete="nickname" placeholder="e.g. Amine" required>
+          </label>
+          <fieldset class="rate" id="rate">
+            <legend>Your rating</legend>
+            <input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5 stars"><span aria-hidden="true">★</span><span class="hp">5 stars</span></label>
+            <input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars"><span aria-hidden="true">★</span><span class="hp">4 stars</span></label>
+            <input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars"><span aria-hidden="true">★</span><span class="hp">3 stars</span></label>
+            <input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars"><span aria-hidden="true">★</span><span class="hp">2 stars</span></label>
+            <input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star"><span aria-hidden="true">★</span><span class="hp">1 star</span></label>
+          </fieldset>
+          <label class="f">Your opinion
+            <textarea id="rtext" maxlength="500" placeholder="What do you like? What could be better?" required></textarea>
+          </label>
+          <div class="count"><span id="cnt">0</span>/500</div>
+          <div class="hp" aria-hidden="true"><label>Website <input type="text" id="rhp" tabindex="-1" autocomplete="off"></label></div>
+          <p class="msg" id="msg" role="status" aria-live="polite"></p>
+          <button class="btn" type="submit" id="rsend">Send my review</button>
+        </form>
+        <div class="rlist" id="rlist" aria-live="polite"><div class="empty">Loading reviews…</div></div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="download">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Start learning today</h2>
+        <p>Create a free account, choose your role, and take your first step from course to career.</p>
+        <div class="row">
+           Upload your APK next to this page and keep the file name, or change it here 
+          <p class="btn" href="formanova.apk" download>Download for Android (APK)</p>
+        </div>
+        <p class="note">If your phone asks, allow installs from your browser for this one file.</p>
+        <div class="stores" aria-label="Store availability">
+          <div class="soon"><small>Soon on</small><b>Google Play</b></div>
+          <div class="soon"><small>Soon on</small><b>App Store</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Formanova</span><span>Learn. Grow. Connect.</span></div></footer>
+
+<script src="js/main.js"></script>
+<script src="js/reviews.js"></script>
+</body>
+</html>
